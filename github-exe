@@ -45,4 +45,21 @@ git branch
 git pull origin main
 cat game.txt
 
+6:
+git switch feature/player-menu 
+git branch 
+vim player-menu.txt
+cat player-menu.txt
+git add player-menu.txt
+git status 
+git commit -m "description menu"
+git log
+git push
+
+7:
+git switch main
+git branch 
+git pull
+ls
+cat player-menu.txt
 
