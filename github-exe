@@ -16,3 +16,27 @@ git remote add origin https://github.com/netanelohana/pixel-quest.git
 git branch -M main
 
 2:
+git push -u origin main
+
+3:
+cd
+git clone https://github.com/netanelohana/pixel-quest.git pixel-quest-clone
+ls
+cd pixel-quest-clone/
+pwd
+ls
+
+4:
+git switch -c feature/player-menu
+git branch
+touch player-menu.txt
+ls
+echo Player menu started >>player-menu.txt 
+cat player-menu.txt
+git add player-menu.txt
+git status
+git commit -m "Player menu started"
+git log
+git push --set-upstream origin feature/player-menu
+
+
