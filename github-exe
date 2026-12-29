@@ -1,0 +1,18 @@
+1:
+mkdir pixel-quest
+ls
+cd pixel-quest
+pwd
+touch game.txt
+ls
+echo Game project ready >> game.txt 
+cat game.txt
+git init
+git status
+git add game.txt
+git commit -m "first commit"
+git log
+git remote add origin https://github.com/netanelohana/pixel-quest.git
+git branch -M main
+
+2:
