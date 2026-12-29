@@ -63,3 +63,19 @@ git pull
 ls
 cat player-menu.txt
 
+8:
+touch settings.txt
+ls
+echo difficulty=normal >> settings.txt
+cat settings.txt
+git add settings.txt
+git status
+git commit -m "normal difficulty"
+git pull --no-rebase origin main
+echo difficulty=balanced > settings.txt 
+cat settings.txt
+git add settings.txt
+git status
+git commit -m "solve conflict"
+git push
+git status
