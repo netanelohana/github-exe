@@ -39,4 +39,10 @@ git commit -m "Player menu started"
 git log
 git push --set-upstream origin feature/player-menu
 
+5:
+git switch main
+git branch
+git pull origin main
+cat game.txt
+
 
